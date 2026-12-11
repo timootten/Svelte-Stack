@@ -12,7 +12,7 @@ permissions:
 jobs:
   ninja-i18n:
     name: Ninja i18n - GitHub Lint Action
-    runs-on: sengi-basic-2-ubuntu-2404
+    runs-on: ubuntu-latest
 
     steps:
       - name: Run Ninja i18n
